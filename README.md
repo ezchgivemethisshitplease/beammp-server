@@ -1,10 +1,10 @@
 # BeamMP lore server
 
-Private BeamMP server in Docker. Runs the pinned official BeamMP Server v3.9.3 and downloads the client mods listed in `mods.txt` at first start. Mods are served to players automatically.
+Private BeamMP server in Docker on a Linux host. Runs the pinned official BeamMP Server v3.9.3 in host network mode and downloads the client mods listed in `mods.txt` at first start. Mods are served to players automatically.
 
 ## Start
 
-Needs Docker with Compose, network access and a BeamMP [Keymaster](https://keymaster.beammp.com/) key. On Windows use Docker Desktop with Linux containers.
+Needs Docker with Compose, network access and a BeamMP [Keymaster](https://keymaster.beammp.com/) key.
 
 ```sh
 cp .env.example .env
@@ -13,7 +13,9 @@ docker compose up -d --build
 docker compose logs -f beammp
 ```
 
-Open TCP and UDP `30814` on the host and forward it on the router. Players connect with Direct Connect to `host:port`.
+Open TCP and UDP `30814` on the host firewall. Players connect with Direct Connect to `host:port`.
+
+The container uses the host network, so `BEAMMP_PORT` sets the listening port directly and there is no Docker port forwarding. Compose does not need `ports`.
 
 ## Mods
 

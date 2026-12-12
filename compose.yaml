@@ -3,8 +3,6 @@ services:
     build: .
     restart: unless-stopped
     env_file: .env
-    ports:
-      - "${BEAMMP_PORT:-30814}:${BEAMMP_PORT:-30814}/tcp"
-      - "${BEAMMP_PORT:-30814}:${BEAMMP_PORT:-30814}/udp"
+    network_mode: host
     volumes:
       - ./data:/server
