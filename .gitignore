@@ -1,0 +1,7 @@
+.env
+data/
+*.zip
+*.log
+BeamMP-Server*
+.DS_Store
+__pycache__/
