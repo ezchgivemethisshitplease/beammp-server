@@ -39,4 +39,4 @@ blackpool_fb72.zip https://www.beamng.com/resources/blackpool-fb72.39435/downloa
 blackpool_superlite.zip https://www.beamng.com/resources/blackpool-superlite.10011/download?version=71345
 cherrier_tango.zip https://www.beamng.com/resources/cherrier-tango-92-96.33512/download?version=71024
 ibishu_saga.zip https://www.beamng.com/resources/ibishu-saga.20208/download?version=41631
-kljp_core.zip https://www.beamng.com/resources/kljp-core-mod.22093/download?version=61454
+coremod_kljp.zip https://www.beamng.com/resources/kljp-core-mod.22093/download?version=61454

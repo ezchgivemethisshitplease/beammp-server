@@ -17,6 +17,15 @@ while read -r file url; do
   mv "$client/$file.part" "$client/$file"
 done < /app/mods.txt
 
+# Ibishu Saga checks its core mod by the raw db.json key, which BeamMP prefixes with "multiplayer"
+if [ -f "$client/ibishu_saga.zip" ]; then
+  tmp=$(mktemp -d)
+  unzip -q "$client/ibishu_saga.zip" scripts/KLJP_verify_saga/search.json -d "$tmp"
+  sed -i 's/"zip": "coremod_kljp"/"zip": "multiplayercoremod_kljp"/' "$tmp/scripts/KLJP_verify_saga/search.json"
+  (cd "$tmp" && zip -q "$client/ibishu_saga.zip" scripts/KLJP_verify_saga/search.json)
+  rm -rf "$tmp"
+fi
+
 cd /app/mods/config_order_badges
 rm -f "$client/config_order_badges.zip"
 zip -qr "$client/config_order_badges.zip" .
