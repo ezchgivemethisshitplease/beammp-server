@@ -1,0 +1,11 @@
+# filename url
+taz_pack.zip https://www.beamng.com/resources/taz-pack.28805/download?version=66241
+all_vanilla_configs.zip https://www.beamng.com/resources/fallgems-config-pack-over-2600-non-modded-configs.27968/download?version=74184
+autobello_aria.zip https://www.beamng.com/resources/1972-autobello-aria.35232/download?version=74845
+etk_k1.zip https://www.beamng.com/resources/1989-etk-k1.31866/download?version=74018
+fps_polonia.zip https://www.beamng.com/resources/fps-polonia.27999/download?version=74030
+hirochi_mistral.zip https://www.beamng.com/resources/hirochi-mistral.23527/download?version=74464
+hirochi_tenor.zip https://www.beamng.com/resources/hirochi-tenor.40548/download?version=75564
+ibishu_crosssport.zip https://www.beamng.com/resources/ibishu-crosssport.30134/download?version=75325
+mistral_expansion.zip https://www.beamng.com/resources/mistral-expansion.37978/download?version=75865
+tenor_ukdm_configs.zip https://www.beamng.com/resources/ukdm-hirochi-tenor.40610/download?version=75718

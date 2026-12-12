@@ -1,4 +1,4 @@
 #!/bin/sh
 set -eu
-python3 /app/setup.py
+/app/setup.sh
 exec /usr/local/bin/BeamMP-Server

@@ -1,7 +1,7 @@
 import { useBridge } from "@/bridge"
 
-const { events, lua } = useBridge()
-const selectors = ".vehicle-grid .grid-content .tile-wrapper, .grid-selector-screen-content .grid-content .tile-wrapper"
+const { events } = useBridge()
+const selectors = ".vehicle-grid .tile-wrapper, .grid-selector-screen-content .grid-content .tile-wrapper"
 const dataEvents = ["VehicleSelectorDataLoaded", "vehicleSelectorDisplayDataSnapshot"]
 let showingConfigs = false
 let observer = null
@@ -46,18 +46,13 @@ function onSnapshot(payload) {
   scheduleUpdate()
 }
 
-export async function onLoad() {
+export function onLoad() {
   style = document.createElement("style")
   style.textContent = `.config-order-badge{display:inline-block;flex:none;margin-right:.35em;padding:.1em .35em;border-radius:.25em;background:#f4a641;color:#1b1b1b;font-size:.78em;font-weight:700;white-space:nowrap}`
   document.head.appendChild(style)
   for (const name of dataEvents) events.on(name, onSnapshot)
   observer = new MutationObserver(scheduleUpdate)
   observer.observe(document.body, { childList: true, subtree: true })
-  try {
-    showingConfigs = isConfigPath(await lua.ui_vehicleSelector_general.resolveCurrentSelectorPath())
-  } catch (error) {
-    console.warn("Config order badges: selector path unavailable", error)
-  }
   scheduleUpdate()
 }
 
