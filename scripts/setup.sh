@@ -17,9 +17,9 @@ while read -r file url; do
   mv "$client/$file.part" "$client/$file"
 done < /app/mods.txt
 
-cd /app/mods
+cd /app/mods/config_order_badges
 rm -f "$client/config_order_badges.zip"
-zip -qr "$client/config_order_badges.zip" config_order_badges
+zip -qr "$client/config_order_badges.zip" .
 
 cat > /server/ServerConfig.toml <<EOF
 [General]

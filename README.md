@@ -21,9 +21,11 @@ The container uses the host network, so `BEAMMP_PORT` sets the listening port di
 
 `mods.txt` has one mod per line: `filename url`. Add a direct ZIP link, restart with `docker compose up -d --force-recreate` and it downloads into `data/Resources/Client`. Remove a line and delete the ZIP from `data/Resources/Client` to drop a mod. Existing ZIPs are not downloaded again.
 
-The server also packs `mods/config_order_badges` (configuration numbers in the vehicle selector) into the client folder on every start.
+The server also packs `mods/config_order_badges` (vehicle and configuration numbers in the vehicle selector) into the client folder on every start.
 
-Current pack: TAZ Pack, FallGem's vanilla configurations, six lore-friendly cars and two add-on packs. Total is about 1.3 GB, so the first join on the default 8-player server downloads a lot once.
+Current pack: 37 mods, about 5.1 GB. First join downloads all of it once.
+
+Vehicles were taken from the maintained lore-friendly 0.40 list. Most carry an explicit 0.40 update; the older ones are confirmed working by reviews. KLJP Core is required by Ibishu Saga.
 
 Mod sources:
 
@@ -39,6 +41,34 @@ Mod sources:
 | Ibishu CrossSport | https://www.beamng.com/resources/ibishu-crosssport.30134/ |
 | Mistral Expansion | https://www.beamng.com/resources/mistral-expansion.37978/ |
 | UKDM Hirochi Tenor | https://www.beamng.com/resources/ukdm-hirochi-tenor.40610/ |
+| Hirochi CCF (MX-5-like roadster) | https://www.beamng.com/resources/2020-hirochi-ccf.29318/ |
+| ETK K-Series (1994) | https://www.beamng.com/resources/1994-etk-k-series.20482/ |
+| Carbonworks F4 | https://www.beamng.com/resources/carbonworks-f4.27561/ |
+| Gavril MT-Series | https://www.beamng.com/resources/87-98-gavril-mt-series.38126/ |
+| European Ibishu Pessima + GAF Vitesse | https://www.beamng.com/resources/european-ibishu-pessima-chinese-gaf-ibishu-vitesse.28969/ |
+| Ibishu Claria (1976) | https://www.beamng.com/resources/1976-ibishu-claria.23101/ |
+| Ibishu King Gym (1982) | https://www.beamng.com/resources/1982-ibishu-king-gym.39128/ |
+| Soliad Wakefield | https://www.beamng.com/resources/soliad-wakefield.37694/ |
+| AW Bete | https://www.beamng.com/resources/aw-bete.25748/ |
+| AW Type 1 | https://www.beamng.com/resources/aw-type-1.36664/ |
+| Bruckell ECV | https://www.beamng.com/resources/bruckell-ecv.38462/ |
+| Hirochi Aero bus | https://www.beamng.com/resources/hirochi-aero-japanese-bus.29094/ |
+| Gavril Heavystar II | https://www.beamng.com/resources/gavril-heavystar-ii.37902/ |
+| Hirochi GT6 (1967) | https://www.beamng.com/resources/1967-1970-hirochi-gt6.39549/ |
+| Ibishu 300BX | https://www.beamng.com/resources/1980s-ibishu-300bx.19834/ |
+| Ibishu Mirena | https://www.beamng.com/resources/ibishu-mirena-2000-2010.31619/ |
+| Procyon Centauri | https://www.beamng.com/resources/2022-procyon-centauri.24393/ |
+| Procyon Vela | https://www.beamng.com/resources/2022-procyon-vela.29756/ |
+| Trackfab Apache | https://www.beamng.com/resources/trackfab-apache.23979/ |
+| Trackfab Tomahawk | https://www.beamng.com/resources/trackfab-tomahawk.31871/ |
+| Brutto Grander / Myrmidon / M-Series | https://www.beamng.com/resources/1986-2016-brutto-grander-myrmidon-m-series.23325/ |
+| Gavril Vertex NA2 | https://www.beamng.com/resources/gavril-vertex-na2.13061/ |
+| Blackpool FB72 | https://www.beamng.com/resources/blackpool-fb72.39435/ |
+| Blackpool Superlite | https://www.beamng.com/resources/blackpool-superlite.10011/ |
+| Cherrier Tango | https://www.beamng.com/resources/cherrier-tango-92-96.33512/ |
+| Ibishu Saga | https://www.beamng.com/resources/ibishu-saga.20208/ |
+| KLJP Core (required by Saga) | https://www.beamng.com/resources/kljp-core-mod.22093/ |
+
 
 BeamNG resource links carry a version ID. When a mod updates, replace its URL in `mods.txt` and delete the old ZIP from `data/Resources/Client`.
 

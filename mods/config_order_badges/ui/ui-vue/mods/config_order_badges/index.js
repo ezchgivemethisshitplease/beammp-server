@@ -3,14 +3,14 @@ import { useBridge } from "@/bridge"
 const { events } = useBridge()
 const selectors = ".vehicle-grid .tile-wrapper, .grid-selector-screen-content .grid-content .tile-wrapper"
 const dataEvents = ["VehicleSelectorDataLoaded", "vehicleSelectorDisplayDataSnapshot"]
-let showingConfigs = false
+let showingVehicles = false
 let observer = null
 let frame = 0
 let style = null
 
-function isConfigPath(path) {
+function isVehiclePath(path) {
   const type = path?.keys?.[0]
-  return type === "configsForBrandSubModelOrModel" || type === "configsForModel"
+  return type === "allModels" || type === "configsForBrandSubModelOrModel" || type === "configsForModel"
 }
 
 function updateBadges() {
@@ -18,9 +18,9 @@ function updateBadges() {
   const wrappers = [...document.querySelectorAll(selectors)]
   const tiles = wrappers.filter(wrapper => wrapper.querySelector(".tile > .item-label > .item-name"))
   for (const badge of document.querySelectorAll(".config-order-badge")) {
-    if (!showingConfigs || !tiles.some(tile => tile.contains(badge))) badge.remove()
+    if (!showingVehicles || !tiles.some(tile => tile.contains(badge))) badge.remove()
   }
-  if (!showingConfigs) return
+  if (!showingVehicles) return
   const total = tiles.length
   tiles.forEach((wrapper, index) => {
     const label = wrapper.querySelector(".tile > .item-label")
@@ -32,7 +32,7 @@ function updateBadges() {
     }
     const number = `${index + 1} / ${total}`
     if (badge.textContent !== number) badge.textContent = number
-    badge.setAttribute("aria-label", `Configuration ${index + 1} of ${total}`)
+    badge.setAttribute("aria-label", `Vehicle ${index + 1} of ${total}`)
   })
 }
 
@@ -42,7 +42,7 @@ function scheduleUpdate() {
 
 function onSnapshot(payload) {
   if (payload?.backendName !== "vehicleSelector" || !payload.snapshot?.path) return
-  showingConfigs = isConfigPath(payload.snapshot.path)
+  showingVehicles = isVehiclePath(payload.snapshot.path)
   scheduleUpdate()
 }
 
@@ -62,7 +62,7 @@ export function onUnload() {
   observer = null
   if (frame) cancelAnimationFrame(frame)
   frame = 0
-  showingConfigs = false
+  showingVehicles = false
   for (const badge of document.querySelectorAll(".config-order-badge")) badge.remove()
   style?.remove()
   style = null

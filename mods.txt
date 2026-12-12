@@ -9,3 +9,34 @@ hirochi_tenor.zip https://www.beamng.com/resources/hirochi-tenor.40548/download?
 ibishu_crosssport.zip https://www.beamng.com/resources/ibishu-crosssport.30134/download?version=75325
 mistral_expansion.zip https://www.beamng.com/resources/mistral-expansion.37978/download?version=75865
 tenor_ukdm_configs.zip https://www.beamng.com/resources/ukdm-hirochi-tenor.40610/download?version=75718
+
+# 0.40 lore-friendly vehicles
+hirochi_ccf.zip https://www.beamng.com/resources/2020-hirochi-ccf.29318/download?version=74976
+etk_k_series.zip https://www.beamng.com/resources/1994-etk-k-series.20482/download?version=74938
+carbonworks_f4.zip https://www.beamng.com/resources/carbonworks-f4.27561/download?version=74935
+gavril_mt_series.zip https://www.beamng.com/resources/87-98-gavril-mt-series.38126/download?version=73822
+ibishu_pessima_vitesse.zip https://www.beamng.com/resources/european-ibishu-pessima-chinese-gaf-ibishu-vitesse.28969/download?version=73903
+ibishu_claria.zip https://www.beamng.com/resources/1976-ibishu-claria.23101/download?version=75508
+ibishu_king_gym.zip https://www.beamng.com/resources/1982-ibishu-king-gym.39128/download?version=75016
+soliad_wakefield.zip https://www.beamng.com/resources/soliad-wakefield.37694/download?version=73840
+aw_bete.zip https://www.beamng.com/resources/aw-bete.25748/download?version=74077
+aw_type1.zip https://www.beamng.com/resources/aw-type-1.36664/download?version=73168
+bruckell_ecv.zip https://www.beamng.com/resources/bruckell-ecv.38462/download?version=75589
+hirochi_aero.zip https://www.beamng.com/resources/hirochi-aero-japanese-bus.29094/download?version=74157
+gavril_heavystar2.zip https://www.beamng.com/resources/gavril-heavystar-ii.37902/download?version=74246
+hirochi_gt6.zip https://www.beamng.com/resources/1967-1970-hirochi-gt6.39549/download?version=73010
+
+# older but working lore-friendly vehicles
+ibishu_300bx.zip https://www.beamng.com/resources/1980s-ibishu-300bx.19834/download?version=71239
+ibishu_mirena.zip https://www.beamng.com/resources/ibishu-mirena-2000-2010.31619/download?version=71803
+procyon_centauri.zip https://www.beamng.com/resources/2022-procyon-centauri.24393/download?version=71569
+procyon_vela.zip https://www.beamng.com/resources/2022-procyon-vela.29756/download?version=72371
+trackfab_apache.zip https://www.beamng.com/resources/trackfab-apache.23979/download?version=71323
+trackfab_tomahawk.zip https://www.beamng.com/resources/trackfab-tomahawk.31871/download?version=71322
+brutto_grander_myrmidon.zip https://www.beamng.com/resources/1986-2016-brutto-grander-myrmidon-m-series.23325/download?version=72850
+gavril_vertex_na2.zip https://www.beamng.com/resources/gavril-vertex-na2.13061/download?version=73096
+blackpool_fb72.zip https://www.beamng.com/resources/blackpool-fb72.39435/download?version=72678
+blackpool_superlite.zip https://www.beamng.com/resources/blackpool-superlite.10011/download?version=71345
+cherrier_tango.zip https://www.beamng.com/resources/cherrier-tango-92-96.33512/download?version=71024
+ibishu_saga.zip https://www.beamng.com/resources/ibishu-saga.20208/download?version=41631
+kljp_core.zip https://www.beamng.com/resources/kljp-core-mod.22093/download?version=61454
